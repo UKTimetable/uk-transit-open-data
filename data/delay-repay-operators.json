@@ -1,0 +1,226 @@
+{
+  "description": "UK rail operator Delay Repay compensation schemes (DR15, DR30, DR60), claim windows, and official claim portal URLs.",
+  "directoryPage": "https://uktimetable.com/delay-repay",
+  "operators": [
+    {
+      "slug": "avanti-west-coast",
+      "name": "Avanti West Coast",
+      "scheme": "DR15",
+      "claimWindowDays": 28,
+      "payoutTime": "5–10 business days",
+      "region": "London Euston, Birmingham, Manchester, Liverpool & Glasgow",
+      "officialClaimUrl": "https://www.avantiwestcoast.co.uk/help-and-support/delay-repay",
+      "guideUrl": "https://uktimetable.com/delay-repay/avanti-west-coast"
+    },
+    {
+      "slug": "gwr",
+      "name": "Great Western Railway (GWR)",
+      "scheme": "DR15",
+      "claimWindowDays": 28,
+      "payoutTime": "5–14 business days",
+      "region": "London Paddington, Bristol, Bath, Cardiff, Exeter & Penzance",
+      "officialClaimUrl": "https://www.gwr.com/help-and-support/refunds-and-compensation/delay-repay",
+      "guideUrl": "https://uktimetable.com/delay-repay/gwr"
+    },
+    {
+      "slug": "swr",
+      "name": "South Western Railway (SWR)",
+      "scheme": "DR15",
+      "claimWindowDays": 28,
+      "payoutTime": "7–14 business days",
+      "region": "London Waterloo, Surrey, Hampshire, Dorset & Isle of Wight",
+      "officialClaimUrl": "https://www.southwesternrailway.com/contact-and-help/refunds-and-compensation/delay-repay",
+      "guideUrl": "https://uktimetable.com/delay-repay/swr"
+    },
+    {
+      "slug": "crosscountry",
+      "name": "CrossCountry",
+      "scheme": "DR15",
+      "claimWindowDays": 28,
+      "payoutTime": "5–10 business days",
+      "region": "Cross-UK, Birmingham New Street, Bristol, Manchester & Scotland",
+      "officialClaimUrl": "https://www.crosscountrytrains.co.uk/customer-service/delay-repay",
+      "guideUrl": "https://uktimetable.com/delay-repay/crosscountry"
+    },
+    {
+      "slug": "emr",
+      "name": "East Midlands Railway (EMR)",
+      "scheme": "DR15",
+      "claimWindowDays": 28,
+      "payoutTime": "5–10 business days",
+      "region": "London St Pancras, Leicester, Nottingham, Derby & Sheffield",
+      "officialClaimUrl": "https://www.eastmidlandsrailway.co.uk/help-manage/manage/delay-repay",
+      "guideUrl": "https://uktimetable.com/delay-repay/emr"
+    },
+    {
+      "slug": "lner",
+      "name": "LNER",
+      "scheme": "DR15",
+      "claimWindowDays": 28,
+      "payoutTime": "3–7 business days",
+      "region": "London King's Cross, Peterborough, Leeds, York, Newcastle & Edinburgh",
+      "officialClaimUrl": "https://www.lner.co.uk/customer-service/delay-repay/",
+      "guideUrl": "https://uktimetable.com/delay-repay/lner"
+    },
+    {
+      "slug": "greater-anglia",
+      "name": "Greater Anglia",
+      "scheme": "DR15",
+      "claimWindowDays": 28,
+      "payoutTime": "5–10 business days",
+      "region": "London Liverpool Street, Stansted Airport, Cambridge & Norwich",
+      "officialClaimUrl": "https://www.greateranglia.co.uk/contact-us/delay-repay",
+      "guideUrl": "https://uktimetable.com/delay-repay/greater-anglia"
+    },
+    {
+      "slug": "thameslink",
+      "name": "Thameslink",
+      "scheme": "DR15",
+      "claimWindowDays": 28,
+      "payoutTime": "5–10 business days",
+      "region": "Bedford, Brighton, Gatwick Airport, St Pancras & London Bridge",
+      "officialClaimUrl": "https://www.thameslinkrailway.com/help-and-support/delay-repay",
+      "guideUrl": "https://uktimetable.com/delay-repay/thameslink"
+    },
+    {
+      "slug": "trainline",
+      "name": "Trainline Bookings Guide",
+      "scheme": "DR15",
+      "claimWindowDays": 28,
+      "payoutTime": "Direct from train operator (5–14 days)",
+      "region": "All UK Train Operating Companies",
+      "officialClaimUrl": "https://www.thetrainline.com/help/question/289/what-is-delay-repay",
+      "guideUrl": "https://uktimetable.com/delay-repay/trainline"
+    },
+    {
+      "slug": "northern-trains",
+      "name": "Northern Trains",
+      "scheme": "DR15",
+      "claimWindowDays": 28,
+      "payoutTime": "5–10 business days",
+      "region": "Manchester, Leeds, Liverpool, Newcastle, Sheffield & Lake District",
+      "officialClaimUrl": "https://www.northernrailway.co.uk/delay-repay",
+      "guideUrl": "https://uktimetable.com/delay-repay/northern-trains"
+    },
+    {
+      "slug": "transpennine-express",
+      "name": "TransPennine Express",
+      "scheme": "DR15",
+      "claimWindowDays": 28,
+      "payoutTime": "5–10 business days",
+      "region": "Manchester Airport, Leeds, York, Newcastle, Glasgow & Edinburgh",
+      "officialClaimUrl": "https://www.tpexpress.co.uk/help-and-support/delay-repay",
+      "guideUrl": "https://uktimetable.com/delay-repay/transpennine-express"
+    },
+    {
+      "slug": "southern-railway",
+      "name": "Southern Railway",
+      "scheme": "DR15",
+      "claimWindowDays": 28,
+      "payoutTime": "5–10 business days",
+      "region": "London Victoria, London Bridge, Clapham Junction, Gatwick & Sussex",
+      "officialClaimUrl": "https://www.southernrailway.com/help-and-support/delay-repay",
+      "guideUrl": "https://uktimetable.com/delay-repay/southern-railway"
+    },
+    {
+      "slug": "southeastern",
+      "name": "Southeastern",
+      "scheme": "DR15",
+      "claimWindowDays": 28,
+      "payoutTime": "5–10 business days",
+      "region": "London St Pancras High Speed, London Bridge, Charing Cross & Kent",
+      "officialClaimUrl": "https://www.southeasternrailway.co.uk/help-and-contact/refunds-and-compensation/delay-repay",
+      "guideUrl": "https://uktimetable.com/delay-repay/southeastern"
+    },
+    {
+      "slug": "west-midlands-railway",
+      "name": "West Midlands Railway & London Northwestern",
+      "scheme": "DR15",
+      "claimWindowDays": 28,
+      "payoutTime": "5–10 business days",
+      "region": "Birmingham New Street, Coventry, Wolverhampton, London Euston & Liverpool",
+      "officialClaimUrl": "https://www.westmidlandsrailway.co.uk/contact-us/delay-repay",
+      "guideUrl": "https://uktimetable.com/delay-repay/west-midlands-railway"
+    },
+    {
+      "slug": "scotrail",
+      "name": "ScotRail",
+      "scheme": "DR15",
+      "claimWindowDays": 28,
+      "payoutTime": "5–14 business days",
+      "region": "Glasgow, Edinburgh, Aberdeen, Inverness & Scottish Highlands",
+      "officialClaimUrl": "https://www.scotrail.co.uk/plan-your-journey/delay-repay",
+      "guideUrl": "https://uktimetable.com/delay-repay/scotrail"
+    },
+    {
+      "slug": "transport-for-wales",
+      "name": "Transport for Wales (TfW)",
+      "scheme": "DR15",
+      "claimWindowDays": 28,
+      "payoutTime": "5–10 business days",
+      "region": "Cardiff, Swansea, Newport, North Wales Coast, Borders & Manchester",
+      "officialClaimUrl": "https://tfw.wales/help-and-contact/rail/delay-repay",
+      "guideUrl": "https://uktimetable.com/delay-repay/transport-for-wales"
+    },
+    {
+      "slug": "chiltern-railways",
+      "name": "Chiltern Railways",
+      "scheme": "DR15",
+      "claimWindowDays": 28,
+      "payoutTime": "5–10 business days",
+      "region": "London Marylebone, High Wycombe, Oxford, Banbury & Birmingham",
+      "officialClaimUrl": "https://www.chilternrailways.co.uk/delay-repay",
+      "guideUrl": "https://uktimetable.com/delay-repay/chiltern-railways"
+    },
+    {
+      "slug": "c2c",
+      "name": "c2c",
+      "scheme": "DR15",
+      "claimWindowDays": 28,
+      "payoutTime": "3–7 business days",
+      "region": "London Fenchurch Street, Barking, Basildon & Southend Central",
+      "officialClaimUrl": "https://www.c2c-online.co.uk/help-feedback/delay-repay/",
+      "guideUrl": "https://uktimetable.com/delay-repay/c2c"
+    },
+    {
+      "slug": "lumo",
+      "name": "Lumo",
+      "scheme": "DR30",
+      "claimWindowDays": 28,
+      "payoutTime": "5–10 business days",
+      "region": "London King's Cross to Edinburgh direct",
+      "officialClaimUrl": "https://www.lumo.co.uk/help/delay-repay",
+      "guideUrl": "https://uktimetable.com/delay-repay/lumo"
+    },
+    {
+      "slug": "grand-central",
+      "name": "Grand Central",
+      "scheme": "DR60",
+      "claimWindowDays": 28,
+      "payoutTime": "7–14 business days",
+      "region": "London King's Cross to Bradford, Sunderland & Hartlepool",
+      "officialClaimUrl": "https://www.grandcentralrail.com/help-and-contacts/delay-repay/",
+      "guideUrl": "https://uktimetable.com/delay-repay/grand-central"
+    },
+    {
+      "slug": "hull-trains",
+      "name": "Hull Trains",
+      "scheme": "DR15",
+      "claimWindowDays": 28,
+      "payoutTime": "5–10 business days",
+      "region": "London King's Cross, Grantham, Retford, Doncaster, Selby, Brough, Hull & Beverley",
+      "officialClaimUrl": "https://www.hulltrains.co.uk/travel-information/delay-repay",
+      "guideUrl": "https://uktimetable.com/delay-repay/hull-trains"
+    },
+    {
+      "slug": "caledonian-sleeper",
+      "name": "Caledonian Sleeper",
+      "scheme": "DR30",
+      "claimWindowDays": 28,
+      "payoutTime": "7–14 business days",
+      "region": "London Euston to Edinburgh, Glasgow, Aberdeen, Fort William & Inverness",
+      "officialClaimUrl": "https://www.sleeper.scot/delay-repay/",
+      "guideUrl": "https://uktimetable.com/delay-repay/caledonian-sleeper"
+    }
+  ]
+}

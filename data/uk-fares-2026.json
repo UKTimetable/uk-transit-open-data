@@ -1,0 +1,46 @@
+{
+  "version": "2026.12",
+  "currency": "GBP",
+  "sources": {
+    "london": "Transport for London (TfL) Open Data & 2026 Fares Revisions",
+    "manchester": "Bee Network / TfGM Metrolink 2026 Caps",
+    "westMidlands": "Transport for West Midlands (TfWM) Metro 2026 Fares",
+    "referencePage": "https://uktimetable.com/london/fares-and-tickets"
+  },
+  "london": {
+    "peakWindow": "Mon-Fri 06:30-09:30 & 16:00-19:00",
+    "contactlessDailyCaps": {
+      "zones1to2": "£8.90",
+      "zones1to3": "£10.50",
+      "zones1to4": "£12.80",
+      "zones1to6": "£16.30"
+    },
+    "busAndTram": {
+      "hopperSingle": "£1.85",
+      "dailyCap": "£5.55",
+      "notes": "Unlimited free bus/tram transfers within 60 minutes (Nov 2026 fare)"
+    },
+    "nightTubeLineIds": [
+      "central",
+      "jubilee",
+      "northern",
+      "piccadilly",
+      "victoria"
+    ]
+  },
+  "manchester": {
+    "referencePage": "https://uktimetable.com/manchester/fares-and-tickets",
+    "metrolinkZone1To2DailyCap": "£4.30",
+    "metrolinkAllZonesDailyCap": "£7.10",
+    "beeNetworkBusSingleCap": "£2.00",
+    "multiModalZone1To2DailyCap": "£7.30",
+    "multiModalAllZonesDailyCap": "£9.50"
+  },
+  "westMidlands": {
+    "referencePage": "https://uktimetable.com/birmingham/fares-and-tickets",
+    "metroZone1Day": "£3.60",
+    "metroAllZonesOffPeak1Day": "£5.90",
+    "metroAllZones1Day": "£7.60",
+    "nNetworkDaytripperOffPeak": "£8.90"
+  }
+}
